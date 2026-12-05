@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Fustat:wght@200..800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f5f5;--ink:#111111;--ink-2:rgba(17,17,17,.65);--muted:rgba(17,17,17,.45);--line:#d9d1c5;--soft:#ebe7e1;--dark:#111111;--gold:#ba9969;--beige:#d9d1c5;--on-dark:#f5f5f5;--on-dark-2:rgba(245,245,245,.7)}
+:root{--bg:#f5f5f5;--ink:#111111;--ink-2:rgba(17,17,17,.65);--muted:rgba(17,17,17,.45);--line:#d8d8db;--soft:#e9e9eb;--dark:#111111;--gold:#b8944e;--beige:#d8d8db;--on-dark:#f5f5f5;--on-dark-2:rgba(245,245,245,.7)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Fustat,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
@@ -83,7 +83,7 @@ section{padding:72px 0;border-top:1px solid var(--line)}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .fine{font-size:12.5px;color:var(--muted);text-align:center;max-width:560px;margin:18px auto 0;line-height:1.6}
 
-.note{background:#fff8e6;border:1px dashed var(--gold);color:#6b4f1d;border-radius:14px;padding:12px 16px;font-size:12.5px;line-height:1.5;margin:0 auto 0;max-width:720px}
+.note{background:#e9e9eb;border:1px dashed var(--gold);color:#111111;border-radius:14px;padding:12px 16px;font-size:12.5px;line-height:1.5;margin:0 auto 0;max-width:720px}
 footer{padding:48px 0 64px;text-align:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
 
 @media (max-width:720px){
@@ -102,11 +102,11 @@ body.locked{overflow:hidden;height:100vh}
 #page{opacity:0;transition:opacity .9s ease}
 body.opened #page{opacity:1}
 .gate{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;padding:24px;overflow:hidden;
-  background:radial-gradient(80% 60% at 50% 42%,#f1e8d8 0%,#e2d4bb 55%,#cdbb9c 100%);color:#2a2219;transition:opacity .9s ease,visibility .9s}
+  background:radial-gradient(80% 60% at 50% 42%,#f5f5f5 0%,#e9e9eb 55%,#d8d8db 100%);color:#111111;transition:opacity .9s ease,visibility .9s}
 .gate.gone{opacity:0;visibility:hidden}
 .headline{font-family:Fustat,sans-serif;font-weight:400;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#8a6a34;margin:0;text-align:center;
   transition:opacity .6s,transform .9s}
-.gate .hint{font-size:13px;color:#7d6c55;letter-spacing:.4px;margin:0;min-height:20px;text-align:center;transition:opacity .4s}
+.gate .hint{font-size:13px;color:#8e8f93;letter-spacing:.4px;margin:0;min-height:20px;text-align:center;transition:opacity .4s}
 .gate.opening .hint{opacity:0}
 .gate.opening .headline{opacity:0;transform:translateY(-20px)}
 
@@ -114,9 +114,9 @@ body.opened #page{opacity:1}
 .env{position:relative;width:100%;aspect-ratio:3/2}
 .paper{background-color:#1b1a19;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.env .back{position:absolute;inset:0;border-radius:0 0 4px 4px;box-shadow:0 50px 80px -34px rgba(60,40,10,.55),0 18px 28px -16px rgba(40,25,5,.45)}
+.env .back{position:absolute;inset:0;border-radius:0 0 4px 4px;box-shadow:0 50px 80px -34px rgba(0,0,0,.55),0 18px 28px -16px rgba(0,0,0,.45)}
 .env .back::after{content:"";position:absolute;inset:0;border-radius:0 0 4px 4px;background:linear-gradient(170deg,rgba(255,255,255,.05),rgba(0,0,0,.2))}
-.env .letter{position:absolute;left:5%;right:5%;top:5%;height:90%;border-radius:3px;z-index:2;background:#f5efe3;color:#1d1a16;
+.env .letter{position:absolute;left:5%;right:5%;top:5%;height:90%;border-radius:3px;z-index:2;background:#f5f5f5;color:#111111;
   padding:6% 7%;text-align:left;display:flex;flex-direction:column;justify-content:center;box-shadow:0 2px 14px rgba(0,0,0,.18);transform-origin:50% 50%;will-change:transform}
 .env .letter p{margin:0 0 .9em;font-size:clamp(10.5px,2.9vw,14px);line-height:1.45}
 .env .letter p:last-child{margin:0}
@@ -128,8 +128,8 @@ body.opened #page{opacity:1}
              linear-gradient(180deg,rgba(255,255,255,.03),rgba(0,0,0,.18))}
 .env .name{position:absolute;z-index:4;left:0;right:0;bottom:10%;text-align:center;pointer-events:none;
   font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:clamp(22px,6vw,32px);
-  color:#d9d4cb;text-shadow:0 1px 0 rgba(0,0,0,.6),0 -1px 0 rgba(255,255,255,.08)}
-.env .name small{display:block;font-family:Fustat,sans-serif;font-style:normal;font-weight:400;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:#8d877d;margin-bottom:4px}
+  color:#d9d1c5;text-shadow:0 1px 0 rgba(0,0,0,.6),0 -1px 0 rgba(255,255,255,.08)}
+.env .name small{display:block;font-family:Fustat,sans-serif;font-style:normal;font-weight:400;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:#8e8f93;margin-bottom:4px}
 .env .flap{position:absolute;left:0;right:0;top:0;height:60%;z-index:5;transform-origin:50% 2px;will-change:transform}
 .env .flap .face{position:absolute;inset:0;border-radius:0;clip-path:polygon(0 0,100% 0,100% 7%,52% 98%,50% 100%,48% 98%,0 7%)}
 .env .flap .face::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(0,0,0,.05) 70%,rgba(0,0,0,.25))}
@@ -138,7 +138,7 @@ body.opened #page{opacity:1}
 .gate.opening .flap-shadow{opacity:0}
 .gate.opening .seal{pointer-events:none}
 .env .motto{position:absolute;left:0;right:0;top:26%;text-align:center;font-family:"Cormorant Garamond",serif;font-weight:400;font-style:italic;
-  font-size:clamp(15px,4.2vw,22px);color:#a9a49b;letter-spacing:.01em}
+  font-size:clamp(15px,4.2vw,22px);color:#d9d1c5;letter-spacing:.01em}
 
 .seal{position:absolute;z-index:6;left:50%;top:60%;width:clamp(74px,20vw,104px);transform:translate(-50%,-50%);
   border:0;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;aspect-ratio:752/565}
@@ -148,11 +148,11 @@ body.opened #page{opacity:1}
 .seal .half.l{clip-path:polygon(-30% -30%,51% -30%,46% 28%,54% 52%,47% 130%,-30% 130%)}
 .seal .half.r{clip-path:polygon(51% -30%,130% -30%,130% 130%,47% 130%,54% 52%,46% 28%)}
 .seal::after{content:"";position:absolute;left:50%;top:50%;width:84%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
-  border:1px solid rgba(120,95,55,.6);animation:ring 2.4s ease-out infinite;pointer-events:none}
+  border:1px solid rgba(142,143,147,.6);animation:ring 2.4s ease-out infinite;pointer-events:none}
 @keyframes ring{0%{transform:translate(-50%,-50%) scale(.9);opacity:.9}100%{transform:translate(-50%,-50%) scale(1.45);opacity:0}}
 .gate.opening .seal::after{display:none}
 @media (hover:hover){.seal:hover .half{filter:drop-shadow(0 4px 5px rgba(0,0,0,.45)) brightness(1.08)}}
-.seal:focus-visible{outline:2px solid #efe6d4;outline-offset:6px;border-radius:50%}
+.seal:focus-visible{outline:2px solid #f5f5f5;outline-offset:6px;border-radius:50%}
 
 /* abrir */
 .scene{transition:margin-top 1.1s cubic-bezier(.3,.6,.2,1)}
@@ -160,14 +160,14 @@ body.opened #page{opacity:1}
 .env .back,.env .front,.env .name,.env .flap{transition:filter 1s ease}
 .go{opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .6s,transform .6s;
   display:inline-flex;align-items:center;justify-content:center;padding:15px 30px;border-radius:999px;border:0;cursor:pointer;
-  background:#111;color:#f1e8d8;font:500 15px Fustat,sans-serif}
+  background:#111;color:#f5f5f5;font:500 15px Fustat,sans-serif}
 .go:focus{outline:none}.go:focus-visible{outline:2px solid #111;outline-offset:3px}
 .gate.ready .go{opacity:1;transform:none;pointer-events:auto}
 .gate.ready .hint{display:none}
 
 .gate .error{display:none;max-width:420px;text-align:center}
-.gate .error h2{color:#1d1a16;font-size:22px;margin:0 0 10px}
-.gate .error p{color:#5b5045;font-size:15px;line-height:1.6;margin:0}
+.gate .error h2{color:#111111;font-size:22px;margin:0 0 10px}
+.gate .error p{color:#111111;font-size:15px;line-height:1.6;margin:0}
 .gate.invalid .scene,.gate.invalid .hint,.gate.invalid .go{display:none}
 .gate.invalid .error{display:block}
 .gate.loading .seal{pointer-events:none;opacity:.6}
@@ -222,14 +222,19 @@ footer{font-size:12px}
 /* Tela de link inválido: sem "ACESSO EXCLUSIVO" em cima do título (Kayoan, 04/12/2026); no envelope ele fica. */
 .gate.invalid .headline{display:none}
 /* Envelope: fundo em Dust Beige, envelope em Carbon, carta em Cloud, nome na mesma cor do "tudo é sobre conexão" */
-.gate{background:radial-gradient(80% 60% at 50% 42%,#ece8e1 0%,#e2dcd2 55%,#d9d1c5 100%);color:#111111}
+.gate{background:radial-gradient(80% 60% at 50% 42%,#e9e9eb 0%,#e9e9eb 55%,#d8d8db 100%);color:#111111}
 .headline{color:rgba(17,17,17,.6)}
 .gate .hint{color:rgba(17,17,17,.55);font-size:14px}
 .paper{background-color:#111111}
 .env .letter{background:#f5f5f5;color:#111111}
-.env .name{color:#a9a49b}
-.env .name small{color:rgba(169,164,155,.75)}
+.env .name{color:#d9d1c5}
+.env .name small{color:rgba(217,209,197,.75)}
 @media (max-width:720px){h1{font-size:24px;line-height:31px;letter-spacing:-.3px}h2{font-size:24px}.lead{font-size:16px}.eyebrow,.label{font-size:12px}.big,.price .val{font-size:34px;line-height:1.1}.btn{padding:18px 16px}}
+
+/* Fundo do convite em Ouro (#B8944E), escolha do Kayoan em 04/12/2026: luz clara no centro, Ouro nas bordas.
+   Textos sobre o fundo em Carbon cheio para a leitura. */
+.gate{background:radial-gradient(80% 60% at 50% 42%,#efe6d3 0%,#d9c399 55%,#b8944e 100%)}
+.gate .headline,.gate .hint,.gate .error h2,.gate .error p{color:#111111}
 </style>
 </head>
 <body class="locked">

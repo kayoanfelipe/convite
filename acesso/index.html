@@ -235,9 +235,21 @@ footer{font-size:12px}
    Textos sobre o fundo em Carbon cheio para a leitura. */
 .gate{background:radial-gradient(80% 60% at 50% 42%,#efe6d3 0%,#d9c399 55%,#b8944e 100%)}
 .gate .headline,.gate .hint,.gate .error h2,.gate .error p{color:#111111}
+
+/* Pílula PT | EN (05/12/2026) */
+.tg-lang{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;z-index:60;display:grid;grid-template-columns:1fr 1fr;padding:3px;border-radius:999px;background:rgba(245,245,245,.92);border:1px solid #d8d8db;box-shadow:0 2px 10px rgba(0,0,0,.06);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.tg-lang i{position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:999px;background:#111111;transition:transform .22s cubic-bezier(.4,0,.2,1)}
+.tg-lang[data-l="en"] i{transform:translateX(100%)}
+.tg-lang button{position:relative;z-index:1;appearance:none;border:0;background:none;margin:0;font:600 12px/1 Fustat,-apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.06em;padding:7px 12px;border-radius:999px;color:#535457;cursor:pointer;transition:color .22s}
+.tg-lang button[aria-pressed="true"]{color:#f5f5f5;cursor:default}
+.tg-lang button:focus-visible{outline:2px solid #8e8f93;outline-offset:1px}
+@media (prefers-reduced-motion:reduce){.tg-lang i,.tg-lang button{transition:none}}
+.tg-lang.parado i,.tg-lang.parado button{transition:none}
+@media print{.tg-lang{display:none}}
 </style>
 </head>
 <body class="locked">
+<div class="tg-lang" id="tgLang" role="group" aria-label="Idioma / Language" data-noi18n><i aria-hidden="true"></i><button type="button" data-lang="pt" aria-pressed="true">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tg" viewBox="0 0 59 43"><path d="M30.6908 12.918L35.3902 20.8021C35.6352 21.2154 35.6352 21.7224 35.3902 22.1378L30.6908 30.0177C30.1604 30.9081 28.8354 30.9081 28.3071 30.0177L23.6119 22.1378C23.3627 21.7224 23.3627 21.2154 23.6119 20.8021L28.3071 12.918C28.8375 12.0275 30.1625 12.0275 30.6908 12.918ZM44.1499 30.6866L37.3522 33.6967C37.2776 33.9459 37.1988 34.1973 37.103 34.438C36.6726 35.533 36.0868 36.4958 35.3348 37.3139C34.5871 38.1362 33.7115 38.7816 32.7124 39.2545C31.7133 39.7232 30.6397 39.9554 29.5 39.9554C28.3603 39.9554 27.2867 39.7211 26.2876 39.2545C25.2885 38.7837 24.4129 38.1362 23.6609 37.3139C22.9132 36.4958 22.3231 35.533 21.8971 34.438C21.7991 34.1973 21.7202 33.948 21.6457 33.6967L14.8501 30.6866C14.9375 32.2843 15.3124 33.1833 15.977 34.6084C16.7461 36.2615 17.7984 37.708 19.1362 38.9456C20.474 40.1833 22.027 41.159 23.7951 41.8705C25.5633 42.5799 27.4635 42.9356 29.5 42.9356C31.5365 42.9356 33.4431 42.5778 35.2283 41.8705C37.0135 41.159 38.5664 40.1833 39.8872 38.9456C41.208 37.708 42.2518 36.2615 43.0187 34.6084C43.6833 33.1812 44.0583 32.2843 44.1499 30.6866ZM14.8437 12.2512L21.7565 9.17936C21.8033 9.04302 22.9132 6.71252 23.6609 5.89023C24.4129 5.06795 25.2885 4.42459 26.2876 3.9538C27.2867 3.48514 28.356 3.2508 29.5 3.2508C30.644 3.2508 31.7133 3.48514 32.7124 3.9538C33.7115 4.42459 34.5871 5.06795 35.3348 5.89023C36.0868 6.71252 36.6726 7.67114 37.103 8.7661C37.1562 8.90244 37.1945 9.04302 37.2414 9.17936L44.1541 12.2512C44.0711 10.6322 43.6919 9.72899 43.0208 8.29958C42.2518 6.66566 41.2101 5.22773 39.8893 3.99005C38.5686 2.7481 37.0156 1.77452 35.2304 1.06514C33.4453 0.353625 31.5387 0 29.5021 0C27.4656 0 25.5654 0.353625 23.7973 1.06514C22.0291 1.77452 20.4762 2.7481 19.1384 3.99005C17.8005 5.22773 16.7461 6.66353 15.9792 8.29958C15.3081 9.72899 14.9289 10.6322 14.8459 12.2512H14.8437ZM12.183 30.5204C10.6599 30.0091 9.32845 29.3083 8.18875 28.4179C7.0448 27.5253 6.15008 26.4836 5.49609 25.2928C4.84209 24.1041 4.51617 22.8301 4.51617 21.4689C4.51617 20.1076 4.84209 18.8359 5.49609 17.6451C6.15008 16.4564 7.0448 15.4126 8.18875 14.5221C9.32845 13.6295 10.6599 12.9265 12.183 12.4174C12.3705 12.3556 12.5643 12.3108 12.7561 12.2555L17.1125 4.03051C14.865 4.13063 13.5208 4.57587 11.5354 5.37259C9.26243 6.28861 7.2621 7.53269 5.54297 9.1027C3.82171 10.6748 2.46471 12.5239 1.4784 14.6499C0.49208 16.7759 0 19.0489 0 21.471C0 23.8931 0.49208 26.1576 1.4784 28.2624C2.46471 30.3649 3.82384 32.214 5.54297 33.8053C7.26423 35.4009 9.26243 36.6556 11.5354 37.5674C13.5208 38.3662 14.8672 38.8115 17.1125 38.9137L12.7561 30.6887C12.5643 30.6333 12.3705 30.5843 12.183 30.5225V30.5204ZM46.817 30.5204C48.3401 30.0091 49.6716 29.3083 50.8112 28.4179C51.9552 27.5253 52.8499 26.4836 53.5039 25.2928C54.1579 24.1041 54.4838 22.8301 54.4838 21.4689C54.4838 20.1076 54.1579 18.8359 53.5039 17.6451C52.8499 16.4564 51.9552 15.4126 50.8112 14.5221C49.6716 13.6295 48.3401 12.9265 46.817 12.4174C46.6295 12.3556 46.4357 12.3108 46.2439 12.2555L41.8875 4.03051C44.135 4.13063 45.4792 4.57587 47.4646 5.37259C49.7376 6.28861 51.7379 7.53269 53.457 9.1027C55.1783 10.6748 56.5353 12.5239 57.5216 14.6499C58.5079 16.7759 59 19.0489 59 21.471C59 23.8931 58.5079 26.1576 57.5216 28.2624C56.5353 30.3649 55.1762 32.214 53.457 33.8053C51.7358 35.4009 49.7376 36.6556 47.4646 37.5674C45.4792 38.3662 44.1328 38.8115 41.8875 38.9137L46.2439 30.6887C46.4357 30.6333 46.6295 30.5843 46.817 30.5225V30.5204Z"/></symbol></svg>
 
 
@@ -247,7 +259,7 @@ footer{font-size:12px}
     <div class="env">
       <div class="back paper"></div>
       <div class="letter">
-        <p><span data-nome-curto>Você</span> foi selecionado para o <b>The Group.</b></p>
+        <p><span data-nome-curto data-noi18n>Você</span> foi selecionado para o <b>The Group.</b></p>
         <p>Um grupo restrito às mentes por trás das operações <b>mais lucrativas do país.</b></p>
         <p><b>+R$ 6 bilhões em receita gerada.</b></p>
         <p>A partir de agora, você vai entender como funciona e como <b>garantir seu acesso.</b></p>
@@ -282,6 +294,151 @@ footer{font-size:12px}
 </div>
 
 <script>
+
+const TG_LANG = (() => {
+  const q = new URLSearchParams(location.search).get('lang');
+  const nosso = /(^|\.)ogrupo\.com\.br$/.test(location.hostname);
+  const salva = l => { try { document.cookie = `tg_lang=${l}; path=/; max-age=31536000; SameSite=Lax${nosso ? '; domain=.ogrupo.com.br' : ''}`; } catch (_) {} };
+  let lang = 'pt';
+  if (q === 'en' || q === 'pt') { lang = q; salva(q); }
+  else { const m = document.cookie.match(/(?:^|; )tg_lang=(pt|en)/); if (m) lang = m[1]; }
+  const orig = new WeakMap(), ATTR = ['placeholder', 'aria-label', 'title'];
+  let dict = {}, depois = [];
+  function aplica(root = document.body) {
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    let n;
+    while ((n = w.nextNode())) {
+      const p = n.parentElement;
+      if (!p || p.closest('script,style,[data-noi18n]')) continue;
+      if (!orig.has(n)) orig.set(n, n.nodeValue);
+      const pt = orig.get(n), k = pt.trim();
+      if (!k) continue;
+      const v = lang === 'en' && dict[k] != null ? pt.replace(k, dict[k]) : pt;
+      if (n.nodeValue !== v) n.nodeValue = v;
+    }
+    root.querySelectorAll('[placeholder],[aria-label],[title]').forEach(el => {
+      if (el.closest('[data-noi18n]')) return;
+      ATTR.forEach(a => {
+        if (!el.hasAttribute(a)) return;
+        const key = 'data-pt-' + a;
+        if (!el.hasAttribute(key)) el.setAttribute(key, el.getAttribute(a));
+        const pt = el.getAttribute(key);
+        el.setAttribute(a, lang === 'en' && dict[pt] != null ? dict[pt] : pt);
+      });
+    });
+  }
+  function pinta() {
+    const p = document.getElementById('tgLang'); if (!p) return;
+    p.dataset.l = lang;
+    p.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false'));
+  }
+  function troca(l) {
+    if (l === lang) return;
+    lang = l; salva(l);
+    document.documentElement.lang = l === 'en' ? 'en' : 'pt-BR';
+    aplica(); pinta(); depois.forEach(f => { try { f(l); } catch (_) {} });
+  }
+  function inicia(d, aoTrocar) {
+    dict = d || {}; if (aoTrocar) depois.push(aoTrocar);
+    document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+    const p = document.getElementById('tgLang');
+    if (p) p.addEventListener('click', e => { const b = e.target.closest('[data-lang]'); if (b) troca(b.dataset.lang); });
+    // Ao abrir, a pílula já nasce no lugar certo (sem deslizar); a animação vale só para a troca.
+    if (p) { p.classList.add('parado'); setTimeout(() => p.classList.remove('parado'), 60); }
+    pinta(); if (lang === 'en') aplica();
+    depois.forEach(f => { try { f(lang); } catch (_) {} });
+  }
+  return { inicia, aplica, en: () => lang === 'en', get lang() { return lang; } };
+})();
+const T = (pt, en) => TG_LANG.en() ? en : pt;
+const TG_DICT = {
+"ACESSO EXCLUSIVO": "EXCLUSIVE ACCESS",
+"foi selecionado para o": "have been selected for",
+"The Group.": "The Group.",
+"Um grupo restrito às mentes por trás das operações": "A private group for the minds behind the",
+"mais lucrativas do país.": "world's most profitable businesses.",
+"+R$ 6 bilhões em receita gerada.": "US$ 1B+ in revenue generated.",
+"A partir de agora, você vai entender como funciona e como": "Next, you'll see how it works and how to",
+"garantir seu acesso.": "secure your place.",
+"Você": "You",
+"tudo é sobre conexão.": "it's all about connection.",
+"Acesso ao The Group": "Access to The Group",
+"Abrir o acesso": "Open your access",
+"Toque no selo para abrir": "Tap the seal to open",
+"Ver como funciona": "See how it works",
+"Este acesso não está disponível": "This access isn't available",
+"O link pode estar incompleto. Os acessos do The Group são pessoais. Se você recebeu este link do Kayoan, fale com ele pelo WhatsApp.": "The link may be incomplete. Access to The Group is personal. If Kayoan sent you this link, please reach out to him on WhatsApp.",
+"The Group · Tudo é sobre conexão.": "The Group · It's all about connection.",
+"Acesso pessoal e intransferível.": "Personal, non-transferable access.",
+"Membros por convocação": "Membership by invitation only",
+"Seu lugar no The Group": "Your place in The Group",
+"Um grupo restrito às mentes por trás das operações mais lucrativas do país: quem escala infoprodutos, nutracêuticos, SaaS, aplicativos e DTC Brands.": "A private group for the minds behind the world's most profitable businesses: people scaling info products, nutra, SaaS, apps and DTC brands.",
+"Preparado para": "Prepared for",
+"você": "you",
+"R$ 6 bi+": "US$ 1B+",
+"em receita gerada, somando as operações dos membros": "in revenue generated across members' businesses",
+"Infoproduto": "Info products",
+"Aplicativos": "Apps",
+"O que você recebe": "What you get",
+"Estar perto de quem faz o que você faz": "Being close to people who do what you do",
+"Ninguém entra aqui para assistir aula. O grupo existe para colocar você na mesa certa, com as pessoas certas, e o Kayoan faz a ponte.": "Nobody joins to sit through classes. The group exists to put you at the right table, with the right people, and Kayoan makes the introductions.",
+"Todo dia": "Every day",
+"O grupo, no app próprio": "The group, in its own app",
+"Conversa do dia a dia, notícias do mercado e acesso direto a todos os membros, sem precisar chamar no privado.": "Day-to-day conversation, market news and direct access to every member, without having to send a private message.",
+"Grupo geral e subgrupos por cidade": "Main group and city subgroups",
+"The Bank: quem agrega no grupo ganha coins e premiações": "The Bank: members who add value earn coins and rewards",
+"Todo mês": "Every month",
+"Encontros regionais": "Regional meetups",
+"Mesas pequenas, de até 6 pessoas, onde houver membros. Jantar, almoço, charuto, golfe e outros formatos.": "Small tables of up to 6 people, wherever there are members. Dinner, lunch, cigars, golf and other formats.",
+"Duas vezes por ano": "Twice a year",
+"O encontro do grupo inteiro. Sem palestra e sem convidado no palco: mesas redondas, comida e bebida à vontade, pôquer, sinuca, charuto e fotógrafo.": "The whole group's gathering. No talks and no one on stage: roundtables, open food and drinks, poker, pool, cigars and a photographer.",
+"Visibilidade": "Visibility",
+"Podcast e Instagram": "Podcast and Instagram",
+"Espaço no podcast do The Group para falar de um assunto que você domina, além de divulgação no Instagram do grupo e do Kayoan.": "A spot on The Group's podcast to talk about something you know well, plus features on the group's and Kayoan's Instagram.",
+"A cada 30 e 90 dias": "Every 30 and 90 days",
+"Acompanhamento": "Check-ins",
+"Um contato rápido todo mês. A cada 90 dias, uma conversa mais longa sobre resultado, o que você está fazendo e quem pode te ajudar agora.": "A quick check-in every month. Every 90 days, a longer conversation about results, what you're working on and who can help you right now.",
+"Primeiro dia": "Day one",
+"Entrada no grupo": "Joining the group",
+"Apresentação para todos os membros, divulgação no Instagram e seu perfil no app. No primeiro mês, um encontro com membros da sua região.": "An introduction to every member, a feature on Instagram and your profile in the app. In your first month, a meetup with members in your area.",
+"A cada três meses": "Every three months",
+"Convite": "Invitation",
+"A cada três meses, você pode convidar uma pessoa do mercado para passar três meses no grupo com a gente.": "Every three months, you can invite someone from the industry to spend three months in the group with us.",
+"Primeiro ano": "First year",
+"Os encontros presenciais são all inclusive": "In-person meetups are all-inclusive",
+"No primeiro ano, o The Group paga hospedagem, jantares e as duas The House. Sua parte é só a passagem.": "In your first year, The Group covers lodging, dinners and both editions of The House. All you pay for is your flight.",
+"Hospedagem": "Lodging",
+"Jantares e encontros": "Dinners and meetups",
+"The House (2x)": "The House (2x)",
+"Passagem": "Flights",
+"Como o grupo funciona": "How the group works",
+"Regras que todo membro assina": "Rules every member signs",
+"Sem pitch e sem abordagem comercial entre membros. Quem faz leva advertência.": "No pitching and no sales approaches between members. Anyone who does gets a warning.",
+"Sigilo absoluto sobre o que se fala no grupo. Quebrou, está fora.": "Strict confidentiality about what's said in the group. Break it and you're out.",
+"Sua imagem só é usada com a sua autorização.": "Your image is only used with your permission.",
+"Uma pessoa por empresa. Se o sócio quiser entrar, tem condição própria.": "One person per company. If your partner wants to join, there are separate terms.",
+"O grupo garante acesso, encontros e acompanhamento. Resultado, clientes e faturamento dependem de você.": "The group guarantees access, meetups and check-ins. Results, clients and revenue are up to you.",
+"Seu convite": "Your invitation",
+"R$ 30 mil": "US$ 6k",
+"por ano": "per year",
+"Tudo incluso: encontros, as duas The House e hospedagem.": "All-inclusive: meetups, both editions of The House and lodging.",
+"Renovação: R$ 15 mil por ano": "Renewal: US$ 3k per year",
+"A partir do segundo ano, sem o tudo incluso.": "From the second year on, without the all-inclusive package.",
+"Ao aceitar, você escolhe um horário para conversar com o Kayoan. Ele explica como o grupo funciona, e vocês se conhecem.": "Once you accept, you pick a time to talk with Kayoan. He'll explain how the group works, and you'll get to know each other.",
+"Aceitar convite": "Accept the invitation",
+"Próximos passos": "Next steps",
+"Do convite ao primeiro encontro": "From invitation to your first meetup",
+"Aplicação": "Application",
+"Feita. Seu perfil passou pela curadoria e por isso você recebeu este convite.": "Done. Your profile went through curation, which is why you received this invitation.",
+"Aceite do convite": "Accepting the invitation",
+"Você aceita o convite aqui e escolhe o horário da conversa.": "You accept the invitation here and pick a time for the call.",
+"Conversa com o Kayoan": "Call with Kayoan",
+"30 minutos para você entender como o grupo funciona e o Kayoan conhecer você.": "30 minutes for you to understand how the group works and for Kayoan to get to know you.",
+"Entrada no app": "Joining the app",
+"Seu acesso é liberado e você é apresentado ao grupo.": "Your access is turned on and you're introduced to the group.",
+"Primeiro encontro": "First meetup",
+"No primeiro mês, uma mesa com membros da sua região.": "In your first month, a table with members in your area."
+};
 (() => {
   const SUPABASE_URL = 'https://kqucpivagntlmukfghhg.supabase.co';
   const SUPABASE_KEY = 'sb_publishable_yFxha4btvFg2bftRPaPhTA_kZgUNhAV';
@@ -304,11 +461,11 @@ footer{font-size:12px}
     quem = { nome: nome, email: email || '' };
     const curto = nome.split(/\s+/)[0];
     document.querySelectorAll('[data-nome]').forEach(e => e.textContent = nome);
-    document.querySelectorAll('[data-nome-curto]').forEach(e => e.textContent = curto + ', você');
-    document.title = 'Acesso para ' + curto + ' · The Group';
+    curtoNome = curto; titulo();
+    TG_LANG.aplica();
     gate.classList.remove('loading');
   }
-  function invalid() { gate.classList.remove('loading'); gate.classList.add('invalid'); }
+  function invalid() { TG_LANG.aplica(); gate.classList.remove('loading'); gate.classList.add('invalid'); }
 
   async function load() {
     if (demo) {
@@ -326,8 +483,7 @@ footer{font-size:12px}
       const d = await r.json();
       if (d && d.status === 'expirado' && d.nome) {
         const curto = String(d.nome).split(/\s+/)[0];
-        document.querySelector('.gate .error h2').textContent = 'Oi, ' + curto + ', seu acesso venceu';
-        document.querySelector('.gate .error p').textContent = 'Fale com o Kayoan pelo WhatsApp que ele te manda um novo.';
+        vencidoNome = curto; vencido();
         return invalid();
       }
       if (!d || d.status !== 'ok' || !d.nome || !d.html) return invalid();
@@ -340,17 +496,18 @@ footer{font-size:12px}
   function aceito(quando) {
     const box = document.getElementById('aceite');
     if (!box) return;
-    const d = quando ? new Date(quando) : new Date();
-    const dia = d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
-    const hora = d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
-    box.outerHTML = '<div class="aceito" id="aceite"><span class="ok" aria-hidden="true">✓</span><h3>Convite aceito</h3>'
-      + '<p>Em ' + dia + ' às ' + hora + '. Agora escolha o dia e o horário da sua conversa com o Kayoan.</p>'
-      + '<a class="btn" href="' + calUrl() + '" style="margin-top:18px">Escolher dia e horário</a></div>';
+    aceitoEm = quando || aceitoEm || new Date().toISOString();
+    const d = new Date(aceitoEm), L = TG_LANG.en() ? 'en-US' : 'pt-BR';
+    const dia = d.toLocaleDateString(L, TG_LANG.en() ? { month: 'long', day: 'numeric' } : { day: '2-digit', month: '2-digit' });
+    const hora = d.toLocaleTimeString(L, { hour: '2-digit', minute: '2-digit' });
+    box.outerHTML = '<div class="aceito" id="aceite" data-noi18n><span class="ok" aria-hidden="true">✓</span><h3>' + T('Convite aceito', 'Invitation accepted') + '</h3>'
+      + '<p>' + T('Em ' + dia + ' às ' + hora + '. Agora escolha o dia e o horário da sua conversa com o Kayoan.', 'On ' + dia + ' at ' + hora + '. Now pick a day and time for your call with Kayoan.') + '</p>'
+      + '<a class="btn" href="' + calUrl() + '" style="margin-top:18px">' + T('Escolher dia e horário', 'Pick a day and time') + '</a></div>';
   }
   document.addEventListener('click', async ev => {
     const b = ev.target.closest && ev.target.closest('#aceitar');
     if (!b || b.disabled) return;
-    b.disabled = true; b.textContent = 'Aceitando…';
+    b.disabled = true; b.textContent = T('Aceitando…', 'Accepting…');
     if (demo) { aceito(); return setTimeout(() => { location.href = calUrl(); }, 900); }
     try {
       const r = await fetch(SUPABASE_URL + '/rest/v1/rpc/aceitar_convite', {
@@ -361,10 +518,25 @@ footer{font-size:12px}
       const d = r.ok ? await r.json() : null;
       if (d && d.status === 'ok') { aceito(d.aceito_em); return setTimeout(() => { location.href = calUrl(); }, 900); }
     } catch (e) {}
-    b.disabled = false; b.textContent = 'Aceitar convite';
-    alert('Não foi possível aceitar agora. Tente de novo em instantes.');
+    b.disabled = false; b.textContent = T('Aceitar convite', 'Accept the invitation');
+    alert(T('Não foi possível aceitar agora. Tente de novo em instantes.', "We couldn't accept it right now. Please try again in a moment."));
   });
 
+  let curtoNome = '', vencidoNome = '', aceitoEm = null;
+  const titulo = () => {
+    if (curtoNome) {
+      document.title = T('Acesso para ' + curtoNome + ' · The Group', 'Access for ' + curtoNome + ' · The Group');
+      document.querySelectorAll('[data-nome-curto]').forEach(e => e.textContent = T(curtoNome + ', você', curtoNome + ', you'));
+    }
+  };
+  function vencido() {
+    if (!vencidoNome) return;
+    const h = document.querySelector('.gate .error h2'), p = document.querySelector('.gate .error p');
+    h.setAttribute('data-noi18n', ''); p.setAttribute('data-noi18n', '');
+    h.textContent = T('Oi, ' + vencidoNome + ', seu acesso venceu', 'Hi ' + vencidoNome + ', your access has expired');
+    p.textContent = T('Fale com o Kayoan pelo WhatsApp que ele te manda um novo.', "Message Kayoan on WhatsApp and he'll send you a new one.");
+  }
+  TG_LANG.inicia(TG_DICT, () => { titulo(); vencido(); if (aceitoEm) aceito(aceitoEm); });
   let opened = false;
   const $e = s => gate.querySelector(s);
   function open() {

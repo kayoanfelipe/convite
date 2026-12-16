@@ -236,6 +236,33 @@ footer{font-size:12px}
 .gate{background:radial-gradient(80% 60% at 50% 42%,#efe6d3 0%,#d9c399 55%,#b8944e 100%)}
 .gate .headline,.gate .hint,.gate .error h2,.gate .error p{color:#111111}
 
+/* Página do convite (15/12/2026): sem caixas, sem pílulas, sem fundo preto e sem linha entre as seções. O nome do convidado é o maior texto. */
+section{border-top:0}
+footer{border-top:0}
+.lead,.tres p,.regras li,.mercados{text-wrap:balance}
+.topo{padding:104px 0 112px}
+.topo h1{margin:0}
+.topo .para{font-size:16px;color:var(--ink-2);margin:92px 0 12px}
+.topo .nome{font-size:72px;line-height:1.08;font-weight:500;letter-spacing:-1.6px;margin:0 auto;max-width:900px;text-wrap:balance;overflow-wrap:anywhere}
+.mercados{font-size:16px;line-height:1.6;color:var(--ink);margin:22px auto 0}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);margin-top:64px}
+.tres>div{padding:4px 32px;text-align:center}
+.tres>div+div{border-left:1px solid var(--line)}
+.tres h3{font-size:18px;font-weight:600;margin:0 0 10px}
+.tres p{font-size:16px;line-height:1.6;color:var(--ink-2);margin:0}
+.regras{list-style:none;margin:32px auto 0;padding:0;max-width:720px;text-align:center}
+.regras li{padding:20px 0;font-size:16px;line-height:1.6}
+.regras li+li{border-top:1px solid var(--line)}
+@media (max-width:720px){
+  .topo{padding:72px 0 84px}
+  .topo .para{font-size:14px;margin:72px 0 10px}
+  .topo .nome{font-size:clamp(34px,11.4vw,48px);letter-spacing:-.9px}
+  .mercados{font-size:14px}
+  .tres{grid-template-columns:1fr;margin-top:44px}
+  .tres>div{padding:32px 0}
+  .tres>div+div{border-left:0;border-top:1px solid var(--line)}
+}
+
 /* Pílula PT | EN (05/12/2026) */
 .tg-lang{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;z-index:60;display:grid;grid-template-columns:1fr 1fr;padding:3px;border-radius:999px;background:rgba(245,245,245,.92);border:1px solid #d8d8db;box-shadow:0 2px 10px rgba(0,0,0,.06);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .tg-lang i{position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:999px;background:#111111;transition:transform .22s cubic-bezier(.4,0,.2,1)}
@@ -370,6 +397,23 @@ const TG_DICT = {
 "O link pode estar incompleto. Os acessos do The Group são pessoais. Se você recebeu este link do Kayoan, fale com ele pelo WhatsApp.": "The link may be incomplete. Access to The Group is personal. If Kayoan sent you this link, please reach out to him on WhatsApp.",
 "The Group · Tudo é sobre conexão.": "The Group · It's all about connection.",
 "Acesso pessoal e intransferível.": "Personal, non-transferable access.",
+"Nutra · Info · SaaS · Apps · DTC Brands": "Nutra · Info products · SaaS · Apps · DTC Brands",
+"Ninguém entra aqui para assistir aula. O Kayoan conhece cada membro e apresenta você a quem pode ajudar.": "Nobody joins to sit through classes. Kayoan knows every member and introduces you to the people who can help.",
+"O grupo, todos os dias": "The group, every day",
+"A conversa acontece no grupo do WhatsApp e no app do The Group, com acesso direto aos subgrupos por cidade e mercado.": "The conversation happens in the WhatsApp group and in The Group's app, with direct access to the city and industry subgroups.",
+"Uma mesa por mês": "One table a month",
+"De 6 a 12 membros se encontram em um jantar, um charuto ou uma partida de golfe, nas cidades onde o grupo está.": "Between 6 and 12 members meet for dinner, cigars or a round of golf, in the cities where the group is present.",
+"Duas vezes por ano, o grupo inteiro se encontra para mesas redondas, jantares e noites de charuto, pôquer e sinuca.": "Twice a year, the whole group gets together for roundtables, dinners and nights of cigars, poker and pool.",
+"O primeiro ano": "The first year",
+"Hospedagem, jantares e as duas edições da The House já estão incluídos. A passagem fica por sua conta.": "Lodging, dinners and both editions of The House are already included. Flights are on you.",
+"As regras da casa": "House rules",
+"O que se conversa no grupo fica no grupo. Quem quebra essa regra sai e não volta.": "What is said in the group stays in the group. Anyone who breaks this rule is out for good.",
+"Não há abordagem comercial entre membros.": "There are no sales approaches between members.",
+"A sua imagem só é usada com a sua autorização.": "Your image is only used with your permission.",
+"Cada empresa tem um lugar, e a entrada de um sócio tem condição própria.": "Each company has one seat, and a partner can join under separate terms.",
+"O grupo garante o acesso e os encontros, e o resultado depende de cada operação.": "The group guarantees access and the meetups, and results depend on each business.",
+"Sua conversa com o Kayoan": "Your call with Kayoan",
+"Ao aceitar o convite, você escolhe o dia e o horário. Nessa conversa, ele conhece a sua operação e apresenta as condições de entrada.": "Once you accept the invitation, you pick the day and time. On the call, he gets to know your business and walks you through the terms for joining.",
 "Membros por convocação": "Membership by invitation only",
 "Seu lugar no The Group": "Your place in The Group",
 "Um grupo restrito às mentes por trás das operações mais lucrativas do mercado: quem escala infoprodutos, nutracêuticos, SaaS, aplicativos e DTC Brands.": "A private group for the minds behind the most profitable businesses in the industry: people scaling info products, nutra, SaaS, apps and DTC brands.",

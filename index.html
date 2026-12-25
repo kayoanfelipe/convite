@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=Fustat:wght@200..800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f5f5;--ink:#111111;--ink-2:rgba(17,17,17,.65);--muted:rgba(17,17,17,.45);--line:#d8d8db;--soft:#e9e9eb;--dark:#111111;--gold:#b8944e;--beige:#d8d8db;--on-dark:#f5f5f5;--on-dark-2:rgba(245,245,245,.7)}
+:root{--bg:#f5f5f5;--ink:#111111;--ink-2:rgba(17,17,17,.65);--muted:rgba(17,17,17,.45);--line:#d8d8db;--soft:#e9e9eb;--dark:#111111;--gold:#5D5D5D;--beige:#d8d8db;--on-dark:#f5f5f5;--on-dark-2:rgba(245,245,245,.7)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Fustat,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
@@ -103,7 +103,7 @@ body.opened #page{opacity:1}
 .gate{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;padding:24px;overflow:hidden;
   background:radial-gradient(80% 60% at 50% 42%,#f5f5f5 0%,#e9e9eb 55%,#d8d8db 100%);color:#111111;transition:opacity .9s ease,visibility .9s}
 .gate.gone{opacity:0;visibility:hidden}
-.headline{font-family:Fustat,sans-serif;font-weight:400;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#8a6a34;margin:0;text-align:center;
+.headline{font-family:Fustat,sans-serif;font-weight:400;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#5D5D5D;margin:0;text-align:center;
   transition:opacity .6s,transform .9s}
 .gate .hint{font-size:13px;color:#8e8f93;letter-spacing:.4px;margin:0;min-height:20px;text-align:center;transition:opacity .4s}
 .gate.opening .hint{opacity:0}
@@ -127,7 +127,7 @@ body.opened #page{opacity:1}
              linear-gradient(180deg,rgba(255,255,255,.03),rgba(0,0,0,.18))}
 .env .name{position:absolute;z-index:4;left:0;right:0;bottom:10%;text-align:center;pointer-events:none;
   font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:clamp(22px,6vw,32px);
-  color:#d9d1c5;text-shadow:0 1px 0 rgba(0,0,0,.6),0 -1px 0 rgba(255,255,255,.08)}
+  color:#D1D1D1;text-shadow:0 1px 0 rgba(0,0,0,.6),0 -1px 0 rgba(255,255,255,.08)}
 .env .name small{display:block;font-family:Fustat,sans-serif;font-style:normal;font-weight:400;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:#8e8f93;margin-bottom:4px}
 .env .flap{position:absolute;left:0;right:0;top:0;height:60%;z-index:5;transform-origin:50% 2px;will-change:transform}
 .env .flap .face{position:absolute;inset:0;border-radius:0;clip-path:polygon(0 0,100% 0,100% 7%,52% 98%,50% 100%,48% 98%,0 7%)}
@@ -137,7 +137,7 @@ body.opened #page{opacity:1}
 .gate.opening .flap-shadow{opacity:0}
 .gate.opening .seal{pointer-events:none}
 .env .motto{position:absolute;left:0;right:0;top:26%;text-align:center;font-family:"Cormorant Garamond",serif;font-weight:400;font-style:italic;
-  font-size:clamp(15px,4.2vw,22px);color:#d9d1c5;letter-spacing:.01em}
+  font-size:clamp(15px,4.2vw,22px);color:#D1D1D1;letter-spacing:.01em}
 
 .seal{position:absolute;z-index:6;left:50%;top:60%;width:clamp(74px,20vw,104px);transform:translate(-50%,-50%);
   border:0;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;aspect-ratio:752/565}
@@ -226,14 +226,27 @@ footer{font-size:12px}
 .gate .hint{color:rgba(17,17,17,.55);font-size:14px}
 .paper{background-color:#111111}
 .env .letter{background:#f5f5f5;color:#111111}
-.env .name{color:#d9d1c5}
-.env .name small{color:rgba(217,209,197,.75)}
+.env .name{color:#D1D1D1}
+.env .name small{color:#989898}
 @media (max-width:720px){h1{font-size:24px;line-height:31px;letter-spacing:-.3px}h2{font-size:24px}.lead{font-size:16px}.eyebrow,.label{font-size:12px}.big,.price .val{font-size:34px;line-height:1.1}.btn{padding:18px 16px}}
 
-/* Fundo do convite em Ouro (#B8944E), escolha do Kayoan em 04/12/2026: luz clara no centro, Ouro nas bordas.
+/* Fundo do convite em cinza claro, como na página 36 do manual de marca (Kayoan, 25/12/2026). Até então era Ouro (04/12/2026).
    Textos sobre o fundo em Carbon cheio para a leitura. */
-.gate{background:radial-gradient(80% 60% at 50% 42%,#efe6d3 0%,#d9c399 55%,#b8944e 100%)}
+.gate{background:radial-gradient(80% 60% at 50% 42%,#F5F5F5 0%,#D1D1D1 100%)}
 .gate .headline,.gate .hint,.gate .error h2,.gate .error p{color:#111111}
+
+/* Forro do envelope (25/12/2026): o monograma com um losango aceso, centrado na ponta da aba.
+   Aparece quando a aba passa da metade do giro. O desenho é virado para ficar em pé com a aba aberta. */
+.env .flap .face.in{opacity:0;background:#111111}
+.env .flap .face.in::after{display:none}
+.env .flap .face.in::before{content:"";position:absolute;inset:0;background:url(forro.svg) center/100% 100% no-repeat;transform:scaleY(-1)}
+@media (max-width:560px){.env .flap .face.in::before{background-image:url(forro-celular.svg)}}
+/* Losango no fim da carta, como assinatura, com a altura dele livre em volta (manual, p. 11 e 36). */
+.env .letter p:last-of-type{margin-bottom:0}
+/* o texto sobe um pouco dentro da carta para o losango não encostar na boca do envelope */
+.env .letter{padding-bottom:calc(6% + 24px)}
+@media (max-width:560px){.env .letter{padding-bottom:calc(6% + 36px)}}
+.env .letter .assina{display:block;flex:none;width:8px;height:12px;margin-top:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='23.43 12.25 12.15 18.44'%3E%3Cpath d='M30.6908 12.918L35.3902 20.8021C35.6352 21.2154 35.6352 21.7224 35.3902 22.1378L30.6908 30.0177C30.1604 30.9081 28.8354 30.9081 28.3071 30.0177L23.6119 22.1378C23.3627 21.7224 23.3627 21.2154 23.6119 20.8021L28.3071 12.918C28.8375 12.0275 30.1625 12.0275 30.6908 12.918Z' fill='%23111111'/%3E%3C/svg%3E") no-repeat center/contain}
 
 /* Pílula PT | EN (05/12/2026) */
 .tg-lang{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;z-index:60;display:grid;grid-template-columns:1fr 1fr;padding:3px;border-radius:999px;background:rgba(245,245,245,.92);border:1px solid #d8d8db;box-shadow:0 2px 10px rgba(0,0,0,.06);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
@@ -262,12 +275,14 @@ footer{font-size:12px}
         <p>Um grupo restrito às mentes por trás das operações <b>que escalam com resposta direta.</b></p>
         <p><b>+R$ 6 bilhões em receita gerada.</b></p>
         <p>A seguir, o que o convite inclui e como <b>aplicar.</b></p>
+        <span class="assina" aria-hidden="true"></span>
       </div>
       <div class="front paper"></div>
       <div class="name"><small>Convite de</small><span data-membro>…</span></div>
       <div class="flap-shadow"></div>
       <div class="flap">
         <div class="face out paper"><span class="motto">tudo é sobre conexão.</span></div>
+        <div class="face in" aria-hidden="true"></div>
       </div>
       <button class="seal" id="seal" type="button" aria-label="Abrir o convite">
         <span class="half l"><img src="selo.png" alt=""></span>
@@ -403,8 +418,8 @@ const TG_DICT = {
 "O encontro do grupo inteiro, com mesas redondas, comida e bebida à vontade, pôquer, sinuca e charuto.": "The whole group's gathering, with roundtables, open food and drinks, poker, pool and cigars.",
 "Só para membros": "Members only",
 "Visibilidade": "Visibility",
-"Podcast e Instagram": "Podcast and Instagram",
-"Espaço no podcast do The Group e divulgação no Instagram do grupo e do Kayoan.": "A spot on The Group's podcast and features on the group's and Kayoan's Instagram.",
+"Podcast": "Podcast",
+"Espaço no podcast do The Group.": "A spot on The Group's podcast.",
 "A cada 30 e 90 dias": "Every 30 and 90 days",
 "Acompanhamento": "Check-ins",
 "Contato todo mês e, a cada 90 dias, uma conversa sobre resultado e sobre quem pode ajudar agora.": "A check-in every month and, every 90 days, a conversation about results and who can help right now.",
@@ -523,6 +538,9 @@ const TG_DICT = {
       { transform: P + 'rotateX(180deg)', zIndex: 1, filter: 'brightness(.85)' }
     ], { duration: 950 * k, delay: 380 * k, easing: 'cubic-bezier(.45,0,.25,1)', fill });
     $e('.motto').animate([{ opacity: 1 }, { opacity: 0 }], { duration: 420 * k, delay: 380 * k, easing: 'ease-in', fill });
+    // o forro aparece junto com a troca de lado da aba (metade do giro, mesma curva)
+    $e('.flap .face.in').animate([{ opacity: 0 }, { opacity: 0, offset: .5 }, { opacity: 1, offset: .501 }, { opacity: 1 }],
+      { duration: 950 * k, delay: 380 * k, easing: 'cubic-bezier(.45,0,.25,1)', fill });
     // 3. a carta sobe, ainda presa dentro do envelope
     $e('.letter').animate([
       { transform: 'translateY(0)' },

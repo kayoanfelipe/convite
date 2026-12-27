@@ -136,8 +136,6 @@ body.opened #page{opacity:1}
   clip-path:polygon(0 0,100% 0,100% 9%,50% 104%,0 9%);background:rgba(0,0,0,.5);filter:blur(4px);transform:translateY(3px);transition:opacity .4s}
 .gate.opening .flap-shadow{opacity:0}
 .gate.opening .seal{pointer-events:none}
-.env .motto{position:absolute;left:0;right:0;top:26%;text-align:center;font-family:"Cormorant Garamond",serif;font-weight:400;font-style:italic;
-  font-size:clamp(15px,4.2vw,22px);color:#D1D1D1;letter-spacing:.01em}
 
 .seal{position:absolute;z-index:6;left:50%;top:60%;width:clamp(74px,20vw,104px);transform:translate(-50%,-50%);
   border:0;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;aspect-ratio:752/565}
@@ -220,7 +218,7 @@ footer{font-size:12px}
 .eyebrow,.label{display:none}
 /* Tela de link inválido: sem "ACESSO EXCLUSIVO" em cima do título (Kayoan, 04/12/2026); no envelope ele fica. */
 .gate.invalid .headline{display:none}
-/* Envelope: fundo em Dust Beige, envelope em Carbon, carta em Cloud, nome na mesma cor do "tudo é sobre conexão" */
+/* Envelope: fundo em Dust Beige, envelope em Carbon, carta em Cloud, nome em cinza claro */
 .gate{background:radial-gradient(80% 60% at 50% 42%,#e9e9eb 0%,#e9e9eb 55%,#d8d8db 100%);color:#111111}
 .headline{color:rgba(17,17,17,.6)}
 .gate .hint{color:rgba(17,17,17,.55);font-size:14px}
@@ -281,7 +279,7 @@ footer{font-size:12px}
       <div class="name"><small>Convite de</small><span data-membro>…</span></div>
       <div class="flap-shadow"></div>
       <div class="flap">
-        <div class="face out paper"><span class="motto">tudo é sobre conexão.</span></div>
+        <div class="face out paper"></div>
         <div class="face in" aria-hidden="true"></div>
       </div>
       <button class="seal" id="seal" type="button" aria-label="Abrir o convite">
@@ -304,7 +302,7 @@ footer{font-size:12px}
 
 <main class="wrap" id="conteudo"></main>
 
-<footer>The Group · Tudo é sobre conexão.<br><span style="font-size:12px">Convite pessoal e intransferível.</span></footer>
+<footer>The Group<br><span style="font-size:12px">Convite pessoal e intransferível.</span></footer>
 </div>
 
 <script>
@@ -376,7 +374,6 @@ const TG_DICT = {
 "aplicar.": "apply.",
 "Um membro": "A member",
 "Convite de": "Invitation from",
-"tudo é sobre conexão.": "it's all about connection.",
 "Convite para o The Group": "Invitation to The Group",
 "Abrir o convite": "Open the invitation",
 "Toque no selo para abrir": "Tap the seal to open",
@@ -385,7 +382,6 @@ const TG_DICT = {
 "O link pode estar incompleto. Se você recebeu este convite de um membro do The Group, fale com ele.": "The link may be incomplete. If a member of The Group sent you this invitation, please reach out to them.",
 "Este convite já foi usado": "This invitation has already been used",
 "Cada convite do The Group vale para uma pessoa.": "Each invitation to The Group is valid for one person.",
-"The Group · Tudo é sobre conexão.": "The Group · It's all about connection.",
 "Convite pessoal e intransferível.": "Personal, non-transferable invitation.",
 "Convite": "Invitation",
 "Três meses no The Group": "Three months in The Group",
@@ -541,7 +537,6 @@ const TG_DICT = {
       { transform: P + 'rotateX(90deg)', zIndex: 1, filter: 'brightness(.7)', offset: .501 },
       { transform: P + 'rotateX(180deg)', zIndex: 1, filter: 'brightness(.85)' }
     ], { duration: 950 * k, delay: 380 * k, easing: 'cubic-bezier(.45,0,.25,1)', fill });
-    $e('.motto').animate([{ opacity: 1 }, { opacity: 0 }], { duration: 420 * k, delay: 380 * k, easing: 'ease-in', fill });
     // o forro aparece junto com a troca de lado da aba (metade do giro, mesma curva)
     $e('.flap .face.in').animate([{ opacity: 0 }, { opacity: 0, offset: .5 }, { opacity: 1, offset: .501 }, { opacity: 1 }],
       { duration: 950 * k, delay: 380 * k, easing: 'cubic-bezier(.45,0,.25,1)', fill });

@@ -137,6 +137,8 @@ body.opened #page{opacity:1}
   clip-path:polygon(0 0,100% 0,100% 9%,50% 104%,0 9%);background:rgba(0,0,0,.5);filter:blur(4px);transform:translateY(3px);transition:opacity .4s}
 .gate.opening .flap-shadow{opacity:0}
 .gate.opening .seal{pointer-events:none}
+.env .motto{position:absolute;left:0;right:0;top:26%;text-align:center;font-family:"Cormorant Garamond",serif;font-weight:400;font-style:italic;
+  font-size:clamp(15px,4.2vw,22px);color:#D1D1D1;letter-spacing:.01em}
 
 .seal{position:absolute;z-index:6;left:50%;top:60%;width:clamp(74px,20vw,104px);transform:translate(-50%,-50%);
   border:0;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;aspect-ratio:752/565}
@@ -308,7 +310,7 @@ body.opened .tg-lang{position:absolute}
       <div class="name"><span data-nome>…</span></div>
       <div class="flap-shadow"></div>
       <div class="flap">
-        <div class="face out paper"></div>
+        <div class="face out paper"><span class="motto">sempre houve um grupo</span></div>
         <div class="face in" aria-hidden="true"></div>
       </div>
       <button class="seal" id="seal" type="button" aria-label="Abrir o acesso">
@@ -331,7 +333,7 @@ body.opened .tg-lang{position:absolute}
 
 <main class="wrap" id="conteudo"></main>
 
-<footer>The Group<br><span style="font-size:12px">Acesso pessoal e intransferível.</span></footer>
+<footer>The Group · sempre houve um grupo<br><span style="font-size:12px">Acesso pessoal e intransferível.</span></footer>
 </div>
 
 <script>
@@ -402,6 +404,8 @@ const TG_DICT = {
 "A partir de agora, você vai entender como funciona e como": "Next, you'll see how it works and how to",
 "garantir seu acesso.": "secure your place.",
 "Você": "You",
+"sempre houve um grupo": "there was always a group",
+"The Group · sempre houve um grupo": "The Group · there was always a group",
 "Acesso ao The Group": "Access to The Group",
 "Abrir o acesso": "Open your access",
 "Toque no selo para abrir": "Tap the seal to open",
@@ -618,6 +622,7 @@ const TG_DICT = {
       { transform: P + 'rotateX(90deg)', zIndex: 1, filter: 'brightness(.7)', offset: .501 },
       { transform: P + 'rotateX(180deg)', zIndex: 1, filter: 'brightness(.85)' }
     ], { duration: 950 * k, delay: 380 * k, easing: 'cubic-bezier(.45,0,.25,1)', fill });
+    $e('.motto').animate([{ opacity: 1 }, { opacity: 0 }], { duration: 420 * k, delay: 380 * k, easing: 'ease-in', fill });
     // o forro aparece junto com a troca de lado da aba (metade do giro, mesma curva)
     $e('.flap .face.in').animate([{ opacity: 0 }, { opacity: 0, offset: .5 }, { opacity: 1, offset: .501 }, { opacity: 1 }],
       { duration: 950 * k, delay: 380 * k, easing: 'cubic-bezier(.45,0,.25,1)', fill });
